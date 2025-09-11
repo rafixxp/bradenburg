@@ -21,7 +21,7 @@ Nama Program : Bradenburg ATM
 /* deklarasi variable global */
 int is_login = 0;
 int percobaan_login = 3;
-int saldo = 5000000;
+int saldo = 0;
 int set_pin = 121212;
 
 /* Array untuk menampung riwayat transaksi */
